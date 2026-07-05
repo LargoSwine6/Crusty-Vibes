@@ -1,0 +1,23 @@
+body{
+    background-color: #121212;
+}
+
+.card{
+    border-radius: 15px;
+}
+
+.form-control{
+    background: #2c2c2c;
+    color: white;
+    border: none;
+}
+
+.form-control:focus{
+    background: #2c2c2c;
+    color: white;
+    box-shadow: 0 0 10px rgba(255, 107, 0, 0.6);
+}
+
+.text-warning{
+    color: #ff6b00 !important;
+}
